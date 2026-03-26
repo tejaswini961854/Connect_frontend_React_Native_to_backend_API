@@ -1,0 +1,10 @@
+# Frontend
+myApp/node_modules/
+myApp/.expo/
+
+# Backend
+__pycache__/
+*.py[cod]
+db.sqlite3
+venv/
+.env
